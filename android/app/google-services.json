@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "797162245304",
+    "project_id": "sekolah-app-df5c3",
+    "storage_bucket": "sekolah-app-df5c3.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797162245304:android:c953babc28fe458284384d",
+        "android_client_info": {
+          "package_name": "com.example.praktikum_mobile_dev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvslDmx3fvxl6khA5DGW9VfNXpfrdlrGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:797162245304:android:4567e3760c43094c84384d",
+        "android_client_info": {
+          "package_name": "com.sekolah.sekolah"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBvslDmx3fvxl6khA5DGW9VfNXpfrdlrGU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
